@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "dul2020",
+    "name": "DUL2020",
+    "description": "Econômico, leitura por LED, pode usar cabo sensor ou martelete."
+  },
+  {
+    "slug": "duo2070",
+    "name": "DUO2070",
+    "description": "Intermediário, display digital, agulhas 3/8” + cabo sensor + martelete."
+  },
+  {
+    "slug": "dl2020",
+    "name": "DL2020",
+    "description": "Robusto, sempre com acessórios (cabo sensor, martelete, sistema DPC)."
+  },
+  {
+    "slug": "duc2020",
+    "name": "DUC2020",
+    "description": "Capacitivo (sem agulhas), leitura por contato direto na madeira."
+  },
+  {
+    "slug": "duc2050l",
+    "name": "DUC2050L",
+    "description": "Capacitivo (sem agulhas), leitura por contato direto na madeira."
+  },
+  {
+    "slug": "dac2020",
+    "name": "DAC2020",
+    "description": "Híbrido (resistivo + capacitivo), o mais completo da linha."
+  }
+]
